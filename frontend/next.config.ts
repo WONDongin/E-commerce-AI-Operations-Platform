@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-
+/* Next.js 설정 */
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
